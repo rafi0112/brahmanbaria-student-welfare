@@ -9,4 +9,4 @@ Disallow: /verify-email
 Disallow: /forgot-password
 Disallow: /reset-password
 
-Sitemap: https://brahmanbaria-student-welfare.pages.dev/sitemap.xml
+Sitemap: https://jnubswa.com/sitemap.xml
